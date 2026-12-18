@@ -14,7 +14,7 @@ import com.example.model.Employee;
 import com.example.service.EmployeeService;
 
 @RestController
-@RequestMapping("/employees")
+@RequestMapping("/employees-s1")
 public class EmployeeController {
 
 	@Autowired
@@ -24,8 +24,6 @@ public class EmployeeController {
 	public ResponseEntity<Employee> save(@RequestBody Employee employee) {
 		return ResponseEntity.ok(employeeService.save(employee));
 	}
-
-
 	
 	@GetMapping("/findall")
 	public ResponseEntity<List<Employee>> findAll() {

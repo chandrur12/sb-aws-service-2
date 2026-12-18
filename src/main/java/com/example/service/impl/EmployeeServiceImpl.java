@@ -12,11 +12,9 @@ import com.example.service.EmployeeService;
 @Service
 public class EmployeeServiceImpl implements EmployeeService {
 
-	
 	@Autowired
 	private EmployeeRepository employeeRepository;
-	
-	
+
 	@Override
 	public Employee save(Employee employee) {
 		return employeeRepository.save(employee);
